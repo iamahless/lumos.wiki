@@ -25,6 +25,7 @@ Install the project CLI with `cargo install lumos-rs-cli`. The `lumos` command c
 - [[Building an application]]: configuration, providers, routes, controllers, migrations, and application-linked CLI commands.
 - [[Architecture]]: crate ownership, feature selection, request handling, and extension boundaries.
 - [[Data APIs and testing]]: Rusticate, JSON:API, authentication, and in-process testing.
+- [[Publishing a release]]: package names, version preparation, partial-release recovery, and verification.
 
 ## Packages
 

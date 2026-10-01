@@ -3,6 +3,7 @@
 - [[Building an application]]
 - [[Architecture]]
 - [[Data APIs and testing]]
+- [[Publishing a release]]
 
 ## Repository
 
